@@ -1,0 +1,18 @@
+.theme-toggle {
+  background: var(--gray-100);
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius);
+  padding: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  color: var(--gray-600);
+}
+
+.theme-toggle:hover {
+  background: var(--gray-200);
+  color: var(--accent);
+  border-color: var(--gray-400);
+}
